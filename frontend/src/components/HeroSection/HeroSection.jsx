@@ -24,14 +24,14 @@ export default function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-screen pt-28 flex items-center overflow-hidden bg-gradient-to-br from-indigo-950 via-purple-900 to-slate-900"
+      className="relative min-h-screen pt-28 flex items-center overflow-hidden bg-black"
     >
       {/* Background Video */}
       <motion.div
         className="absolute inset-0 z-0"
         style={{ opacity: videoOpacity, scale: videoScale }}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-indigo-950/60 via-purple-900/60 to-slate-900/60 z-10" />
+        <div className="absolute inset-0 bg-black/60 z-10" />
         <iframe
           className="absolute inset-0 w-full h-full pointer-events-none"
           src="https://www.youtube.com/embed/onaFfqf_9GM?autoplay=1&mute=1&loop=1&playlist=onaFfqf_9GM&controls=0&rel=0&modestbranding=1&playsinline=1"
@@ -43,9 +43,9 @@ export default function HeroSection() {
 
       {/* Ambient Effects + Grid */}
       <div className="absolute inset-0 z-[1]">
-        <div className="absolute top-1/4 -left-32 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-pink-500/20 rounded-full blur-3xl animate-pulse delay-1000" />
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(251,146,60,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(251,146,60,0.05)_1px,transparent_1px)] bg-[size:60px_60px]" />
+        <div className="absolute top-1/4 -left-32 w-96 h-96 bg-red-500/25 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-red-600/20 rounded-full blur-3xl animate-pulse delay-1000" />
+        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:60px_60px]" />
       </div>
 
       {/* Content */}
@@ -69,7 +69,7 @@ export default function HeroSection() {
             {/* Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.1]">
               <span className="text-white">We Drive </span>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-pink-400 to-orange-500">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600">
                 Revenue,
               </span>
               <br />
@@ -87,7 +87,7 @@ export default function HeroSection() {
             <div className="flex flex-wrap items-center gap-4">
               <Button
                 size="lg"
-                className="bg-gradient-to-r from-orange-500 to-pink-500 text-white px-8 py-6 rounded-full shadow-lg hover:scale-105 transition"
+                className="bg-gradient-to-r from-red-500 to-rose-500 text-white px-8 py-6 rounded-full shadow-lg hover:scale-105 transition"
               >
                 Let’s Grow Together
                 <ArrowRight className="ml-2 w-5 h-5" />
@@ -128,22 +128,18 @@ export default function HeroSection() {
           >
             <div className="relative w-full aspect-square max-w-lg mx-auto">
               {/* Rings */}
-              <div className="absolute inset-0 rounded-full border border-orange-500/20 animate-spin-slow" />
-              <div className="absolute inset-4 rounded-full border border-orange-500/10" />
+              <div className="absolute inset-0 rounded-full border border-red-500/20 animate-spin-slow" />
+              <div className="absolute inset-4 rounded-full border border-red-500/10" />
               <div className="absolute inset-8 rounded-full border border-white/5" />
 
               {/* Center */}
-              <div className="absolute inset-12 rounded-full bg-gradient-to-br from-indigo-900/80 to-purple-900/80 backdrop-blur-xl border border-white/20 flex items-center justify-center shadow-2xl">
-                <div className="text-center space-y-4 p-8">
-                  <div className="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-orange-500 to-pink-500 flex items-center justify-center shadow-lg">
-                    <span className="text-3xl font-bold text-white">FM</span>
-                  </div>
-                  <p className="text-xl font-semibold text-white">
-                    Fabulous Media
-                  </p>
-                  <p className="text-sm text-gray-200">
-                    360° Marketing Agency
-                  </p>
+              <div className="absolute inset-12 rounded-full bg-gradient-to-br from-black/80 to-black/80 backdrop-blur-xl border border-white/20 flex items-center justify-center shadow-2xl">
+                <div className="relative w-24 h-24 flex items-center justify-center rounded-3xl bg-black border border-red-500/40 shadow-xl shadow-red-500/40">
+                  <img
+                    src="/favicon.webp"
+                    alt="Fabulous Media"
+                    className="w-14 h-14 object-contain"
+                  />
                 </div>
               </div>
 
@@ -151,26 +147,23 @@ export default function HeroSection() {
               <motion.div
                 animate={{ y: [-10, 10, -10] }}
                 transition={{ duration: 4, repeat: Infinity }}
-                className="absolute top-10 right-10 px-4 py-2 rounded-lg bg-white/10 backdrop-blur-md border border-white/20"
+                className="absolute top-10 right-10 px-4 py-2 rounded-lg bg-red-500/40 border border-red-400/60 shadow-lg shadow-red-500/40 backdrop-blur-lg hover:shadow-red-500/70 transition-shadow duration-300"
               >
-                ROI Driven
+                <p className="text-sm font-semibold text-white tracking-wide">
+                  ROI Driven
+                </p>
               </motion.div>
 
               <motion.div
                 animate={{ y: [10, -10, 10] }}
                 transition={{ duration: 5, repeat: Infinity }}
-                className="absolute bottom-20 left-0 px-4 py-2 rounded-lg bg-orange-500/30 backdrop-blur-md border border-orange-400/50"
+                className="absolute bottom-20 left-0 px-4 py-2 rounded-lg bg-red-500/40 border border-red-400/60 shadow-lg shadow-red-500/40 backdrop-blur-lg hover:shadow-red-500/70 transition-shadow duration-300"
               >
-                Performance First
+                <p className="text-sm font-semibold text-white tracking-wide">
+                  Performance First
+                </p>
               </motion.div>
 
-              <motion.div
-                animate={{ y: [-8, 8, -8] }}
-                transition={{ duration: 3.5, repeat: Infinity }}
-                className="absolute bottom-10 right-20 px-4 py-2 rounded-lg bg-blue-500/20 backdrop-blur-md border border-blue-500/30"
-              >
-                Global Reach
-              </motion.div>
             </div>
           </motion.div>
         </div>

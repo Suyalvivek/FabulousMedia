@@ -18,13 +18,13 @@ export default function AboutSection() {
       ref={sectionRef}
       className="
         relative overflow-hidden py-40
-        bg-gradient-to-b from-purple-950 via-[#0b0b14] to-black
+        bg-black
         text-white
       "
     >
       {/* Subtle grid */}
       <div
-        className="absolute inset-0 opacity-[0.05]"
+        className="absolute inset-0 opacity-[0.035]"
         style={{
           backgroundImage:
             "linear-gradient(to right, white 1px, transparent 1px), linear-gradient(to bottom, white 1px, transparent 1px)",
@@ -38,7 +38,7 @@ export default function AboutSection() {
           <motion.div style={{ x: textX, opacity: textOpacity }}>
             <h2 className="text-4xl md:text-5xl font-semibold leading-tight">
               We are an <br />
-              <span className="text-white/60">invite-only agency</span>
+              <span className="text-white/50">invite-only agency</span>
             </h2>
 
             <p className="mt-6 text-white/70 text-lg max-w-xl">
@@ -50,22 +50,18 @@ export default function AboutSection() {
           {/* Video */}
           <motion.div style={{ opacity: videoOpacity }}>
             <div className="relative aspect-video rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
-               <iframe
-
-                className="absolute inset-0 w-full h-full"
-
+              <div className="absolute inset-0 bg-black/20 z-10" />
+              <iframe
+                className="absolute inset-0 w-full h-full object-cover"
                 src="https://www.youtube.com/embed/nO6Nvu9Msg0?autoplay=1&mute=1&loop=1&controls=0&modestbranding=1&playlist=nO6Nvu9Msg0"
-
-                title="About Video"
-
-                allow="autoplay; encrypted-media"
-
-                frameBorder="0"
-
+                autoPlay
+                muted
+                loop
+                playsInline
               />
             </div>
 
-            <p className="mt-3 text-sm text-white/40">
+            <p className="mt-3 text-sm text-white/35">
               Our approach to storytelling & brand building
             </p>
           </motion.div>

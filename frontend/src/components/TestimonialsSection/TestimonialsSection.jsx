@@ -56,7 +56,7 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="py-24 lg:py-32 bg-gradient-to-b from-orange-50/30 to-white relative overflow-hidden">
+    <section className="py-24 lg:py-32 bg-[#FAFAFA] relative overflow-hidden">
       <div className="container mx-auto px-6 lg:px-12">
         <motion.div
           initial="hidden"
@@ -68,10 +68,10 @@ export default function TestimonialsSection() {
 
           {/* Testimonials Carousel */}
           <motion.div variants={itemVariants} className="max-w-4xl mx-auto">
-            <div className="relative bg-white rounded-3xl shadow-xl shadow-gray-100 p-8 lg:p-12 border border-gray-100">
+            <div className="relative bg-white rounded-3xl p-8 lg:p-12 border border-black/10 shadow-sm">
               {/* Quote Icon */}
               <div className="absolute top-8 left-8 lg:top-12 lg:left-12">
-                <Quote className="w-12 h-12 text-coral-100" />
+                <Quote className="w-12 h-12 text-red-100" />
               </div>
 
               {/* Testimonial Content */}
@@ -90,20 +90,20 @@ export default function TestimonialsSection() {
                         (_, i) => (
                           <Star
                             key={i}
-                            className="w-5 h-5 text-amber-400 fill-amber-400"
+                            className="w-5 h-5 text-red-500 fill-red-500"
                           />
                         )
                       )}
                     </div>
 
                     {/* Quote */}
-                    <p className="text-xl lg:text-2xl text-slate-700 font-medium leading-relaxed mb-8">
+                    <p className="text-xl lg:text-2xl text-gray-800 font-medium leading-relaxed mb-8">
                       "{testimonials[activeIndex].quote}"
                     </p>
 
                     {/* Author */}
                     <div>
-                      <p className="font-bold text-slate-900 text-lg">
+                      <p className="font-bold text-black text-lg">
                         {testimonials[activeIndex].author}
                       </p>
                       <p className="text-gray-500">
@@ -120,7 +120,7 @@ export default function TestimonialsSection() {
                   variant="outline"
                   size="icon"
                   onClick={prevTestimonial}
-                  className="rounded-full border-gray-200 hover:border-orange-200 hover:bg-orange-50"
+                  className="rounded-full border-black/20 hover:border-red-500 hover:bg-red-50"
                 >
                   <ChevronLeft className="w-5 h-5" />
                 </Button>
@@ -133,8 +133,8 @@ export default function TestimonialsSection() {
                       onClick={() => setActiveIndex(index)}
                       className={`w-2 h-2 rounded-full transition-all duration-300 ${
                         index === activeIndex
-                          ? "w-8 bg-gradient-to-r from-orange-500 to-pink-500"
-                          : "bg-gray-200 hover:bg-gray-300"
+                          ? "w-8 bg-red-500"
+                          : "bg-gray-200 hover:bg-red-200"
                       }`}
                     />
                   ))}
@@ -144,7 +144,7 @@ export default function TestimonialsSection() {
                   variant="outline"
                   size="icon"
                   onClick={nextTestimonial}
-                  className="rounded-full border-gray-200 hover:border-orange-200 hover:bg-orange-50"
+                  className="rounded-full border-black/20 hover:border-red-500 hover:bg-red-50"
                 >
                   <ChevronRight className="w-5 h-5" />
                 </Button>

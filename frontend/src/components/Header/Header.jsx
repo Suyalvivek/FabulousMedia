@@ -3,8 +3,11 @@ import { Button } from "@/components/ui/button";
 
 export default function Header() {
   return (
-    <header className="relative w-full bg-gradient-to-br from-indigo-950 via-purple-900 to-purple-800 z-20">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <header className="relative z-30">
+      {/* Glass Background */}
+      <div className="absolute inset-0 bg-black/60 backdrop-blur-xl border-b border-white/10" />
+
+      <div className="relative max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         
         {/* LOGO */}
         <div className="flex items-center gap-3">
@@ -16,7 +19,7 @@ export default function Header() {
         </div>
 
         {/* NAVIGATION */}
-        <nav className="hidden lg:flex items-center gap-10 text-sm font-medium text-white/90">
+        <nav className="hidden lg:flex items-center gap-10 text-sm font-medium text-white/80">
           {[
             "Home",
             "Digital Service Hub",
@@ -29,10 +32,11 @@ export default function Header() {
               href="#"
               className="
                 relative uppercase tracking-wide
+                transition-colors duration-300
                 hover:text-white
                 after:absolute after:left-0 after:-bottom-2
                 after:h-[2px] after:w-0
-                after:bg-gradient-to-r after:from-orange-500 after:to-pink-500
+                after:bg-red-500
                 hover:after:w-full
                 after:transition-all after:duration-300
               "
@@ -46,11 +50,12 @@ export default function Header() {
         <Button
           size="sm"
           className="
-            bg-gradient-to-r from-orange-500 to-pink-500
+            bg-gradient-to-r from-red-500 to-rose-500
             text-white font-semibold
             rounded-full px-6
-            shadow-md shadow-orange-500/30
-            hover:shadow-orange-500/50
+            shadow-lg shadow-red-500/30
+            hover:shadow-red-500/50
+            transition-all duration-300
           "
         >
           Book a Call

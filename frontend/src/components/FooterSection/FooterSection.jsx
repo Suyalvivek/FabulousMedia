@@ -42,9 +42,9 @@ export default function FooterSection() {
   ];
 
   return (
-    <footer className="bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-950 text-white relative overflow-hidden">
+    <footer className="bg-black text-white relative overflow-hidden">
       {/* Background Elements */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(251,146,60,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(251,146,60,0.03)_1px,transparent_1px)] bg-[size:60px_60px]" />
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:60px_60px]" />
 
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
         <motion.div
@@ -59,15 +59,15 @@ export default function FooterSection() {
             <motion.div variants={itemVariants} className="lg:col-span-1">
               <div className="mb-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-pink-500 flex items-center justify-center shadow-lg">
+                  <div className="w-12 h-12 rounded-xl bg-red-500 flex items-center justify-center shadow-lg">
                     <span className="text-xl font-bold">FM</span>
                   </div>
                   <div>
                     <p className="font-bold text-lg">Fabulous Media</p>
-                    <p className="text-xs text-gray-500">360° Marketing Agency</p>
+                    <p className="text-white/50 text-xs">360° Marketing Agency</p>
                   </div>
                 </div>
-                <p className="text-gray-400 text-sm leading-relaxed">
+                <p className="text-white/65 text-sm leading-relaxed">
                   Driving growth through intelligent marketing since 2008. We don't just deliver clicks — we deliver business results.
                 </p>
               </div>
@@ -79,9 +79,9 @@ export default function FooterSection() {
                     key={index}
                     href={social.href}
                     aria-label={social.label}
-                    className="w-10 h-10 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-orange-500 hover:to-pink-500 flex items-center justify-center transition-all duration-300 group"
+                    className="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-500 flex items-center justify-center transition-all duration-300 group"
                   >
-                    <social.icon className="w-5 h-5 text-gray-300 group-hover:text-white transition-colors duration-300" />
+                    <social.icon className="w-5 h-5 text-white/70 group-hover:text-white transition-colors duration-300" />
                   </a>
                 ))}
               </div>
@@ -89,13 +89,13 @@ export default function FooterSection() {
 
             {/* Services Column */}
             <motion.div variants={itemVariants}>
-              <h4 className="font-bold text-lg mb-6">Services</h4>
+              <h4 className="font-bold text-lg text-white mb-6">Services</h4>
               <ul className="space-y-3">
                 {services.map((service, index) => (
                   <li key={index}>
                     <a 
                       href="#" 
-                      className="text-gray-300 hover:text-orange-400 transition-colors duration-300 text-sm flex items-center gap-1 group"
+                      className="text-white/70 hover:text-red-400 transition-colors duration-300 text-sm flex items-center gap-1 group"
                     >
                       {service}
                       <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -107,13 +107,13 @@ export default function FooterSection() {
 
             {/* Company Column */}
             <motion.div variants={itemVariants}>
-              <h4 className="font-bold text-lg mb-6">Company</h4>
+              <h4 className="font-bold text-lg text-white mb-6">Company</h4>
               <ul className="space-y-3">
                 {company.map((item, index) => (
                   <li key={index}>
                     <a 
                       href="#" 
-                      className="text-gray-300 hover:text-orange-400 transition-colors duration-300 text-sm flex items-center gap-1 group"
+                      className="text-white/70 hover:text-red-400 transition-colors duration-300 text-sm flex items-center gap-1 group"
                     >
                       {item}
                       <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -125,14 +125,14 @@ export default function FooterSection() {
 
             {/* Contact Column */}
             <motion.div variants={itemVariants}>
-              <h4 className="font-bold text-lg mb-6">Get In Touch</h4>
+              <h4 className="font-bold text-lg text-white mb-6">Get In Touch</h4>
               <ul className="space-y-4">
                 <li>
                   <a 
                     href="tel:+917654484444" 
-                    className="flex items-start gap-3 text-gray-300 hover:text-orange-400 transition-colors duration-300 group"
+                    className="flex items-start gap-3 text-white/70 hover:text-red-400 transition-colors duration-300 group"
                   >
-                    <div className="w-8 h-8 rounded-lg bg-white/5 group-hover:bg-orange-500/20 flex items-center justify-center flex-shrink-0 transition-colors duration-300">
+                    <div className="w-8 h-8 rounded-lg bg-white/5 group-hover:bg-red-500/20 flex items-center justify-center flex-shrink-0 transition-colors duration-300">
                       <Phone className="w-4 h-4" />
                     </div>
                     <span className="text-sm">+91 76544 84444</span>
@@ -141,16 +141,16 @@ export default function FooterSection() {
                 <li>
                   <a 
                     href="mailto:hello@fabulousmedia.in" 
-                    className="flex items-start gap-3 text-gray-300 hover:text-orange-400 transition-colors duration-300 group"
+                    className="flex items-start gap-3 text-white/70 hover:text-red-400 transition-colors duration-300 group"
                   >
-                    <div className="w-8 h-8 rounded-lg bg-white/5 group-hover:bg-orange-500/20 flex items-center justify-center flex-shrink-0 transition-colors duration-300">
+                    <div className="w-8 h-8 rounded-lg bg-white/5 group-hover:bg-red-500/20 flex items-center justify-center flex-shrink-0 transition-colors duration-300">
                       <Mail className="w-4 h-4" />
                     </div>
                     <span className="text-sm">hello@fabulousmedia.in</span>
                   </a>
                 </li>
                 <li>
-                  <div className="flex items-start gap-3 text-gray-300">
+                  <div className="flex items-start gap-3 text-white/70">
                     <div className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0">
                       <MapPin className="w-4 h-4" />
                     </div>
@@ -166,14 +166,14 @@ export default function FooterSection() {
             variants={itemVariants}
             className="py-6 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4"
           >
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-white/45">
               © 2024 Fabulous Media. All rights reserved.
             </p>
             <div className="flex gap-6">
-              <a href="#" className="text-sm text-gray-500 hover:text-gray-400 transition-colors duration-300">
+              <a href="#" className="text-sm text-white/45 hover:text-white transition-colors duration-300">
                 Privacy Policy
               </a>
-              <a href="#" className="text-sm text-gray-500 hover:text-gray-400 transition-colors duration-300">
+              <a href="#" className="text-sm text-white/45 hover:text-white transition-colors duration-300">
                 Terms of Service
               </a>
             </div>

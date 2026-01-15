@@ -51,7 +51,7 @@ export default function WhyChooseUsSection() {
   ];
 
   return (
-    <section className="py-24 lg:py-32 bg-white relative overflow-hidden">
+    <section className="py-24 lg:py-32 bg-[#FAFAFA] relative overflow-hidden">
       <div className="container mx-auto px-6 lg:px-12">
         <motion.div
           initial="hidden"
@@ -61,13 +61,13 @@ export default function WhyChooseUsSection() {
         >
           {/* Section Header */}
           <motion.div variants={itemVariants} className="text-center mb-16 lg:mb-20">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 text-white text-sm font-semibold mb-6">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-black text-white text-sm font-semibold mb-6">
               Why Fabulous Media
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-black mb-6 leading-tight">
               What Sets Us
               <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-pink-500">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-rose-500">
                 Apart
               </span>
             </h2>
@@ -86,9 +86,9 @@ export default function WhyChooseUsSection() {
                 key={index}
                 className="relative group"
               >
-                <div className="p-6 lg:p-8 rounded-2xl bg-gradient-to-br from-indigo-900 to-purple-900 text-center hover:from-orange-500 hover:to-pink-500 transition-all duration-500">
-                  <div className="w-12 h-12 mx-auto mb-4 rounded-xl bg-white/10 flex items-center justify-center">
-                    <stat.icon className="w-6 h-6 text-orange-300 group-hover:text-white transition-colors duration-300" />
+                <div className="p-6 lg:p-8 rounded-2xl bg-black hover:bg-black/90 text-center transition-all duration-500">
+                  <div className="w-12 h-12 mx-auto mb-4 rounded-xl bg-white/5 flex items-center justify-center">
+                    <stat.icon className="w-6 h-6 text-red-400 group-hover:text-white transition-colors duration-300" />
                   </div>
                   <p className="text-3xl lg:text-4xl font-bold text-white mb-2">{stat.value}</p>
                   <p className="text-sm text-gray-200 group-hover:text-white/90 transition-colors duration-300">{stat.label}</p>
@@ -105,14 +105,14 @@ export default function WhyChooseUsSection() {
                 variants={itemVariants}
                 className="group"
               >
-                <div className="h-full p-6 lg:p-8 rounded-2xl border border-gray-100 bg-gradient-to-br from-gray-50/50 to-white hover:border-orange-200 hover:shadow-xl hover:shadow-orange-100/50 transition-all duration-500 hover:-translate-y-1">
+                <div className="h-full p-6 lg:p-8 rounded-2xl border border-black/10 bg-white hover:border-black/20 hover:shadow-lg transition-all duration-500 hover:-translate-y-1">
                   <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center group-hover:bg-orange-500 transition-colors duration-300">
-                      <CheckCircle2 className="w-5 h-5 text-orange-500 group-hover:text-white transition-colors duration-300" />
+                    <div className="flex-shrink-0 w-10 h-10 rounded-full bg-red-50 flex items-center justify-center group-hover:bg-red-500 transition-colors duration-300">
+                      <CheckCircle2 className="w-5 h-5 text-red-500 group-hover:text-white transition-colors duration-300" />
                     </div>
                     <div>
-                      <h3 className="text-lg font-bold text-slate-900 mb-2">{item.title}</h3>
-                      <p className="text-gray-600 text-sm leading-relaxed">{item.description}</p>
+                      <h3 className="text-lg font-bold text-black mb-2">{item.title}</h3>
+                      <p className="text-gray-700 text-sm leading-relaxed">{item.description}</p>
                     </div>
                   </div>
                 </div>
@@ -125,9 +125,9 @@ export default function WhyChooseUsSection() {
             variants={itemVariants}
             className="mt-16 text-center"
           >
-            <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-100">
-              <Award className="w-5 h-5 text-amber-500" />
-              <span className="text-sm font-semibold text-amber-700">Recognized by leading industry platforms for excellence in digital marketing</span>
+            <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white border border-black/10">
+              <Award className="w-5 h-5 text-red-500" />
+              <span className="text-sm font-semibold text-gray-800">Recognized by leading industry platforms for excellence in digital marketing</span>
             </div>
           </motion.div>
         </motion.div>

@@ -62,10 +62,8 @@ export default function PortfolioSection() {
   ];
 
   return (
-    <section className="py-24 lg:py-32 bg-gradient-to-b from-white via-orange-50/30 to-white relative overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute top-1/2 right-0 w-96 h-96 bg-pink-100 rounded-full blur-3xl opacity-60" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-orange-100 rounded-full blur-3xl opacity-60" />
+    <section className="py-24 lg:py-32 bg-white relative overflow-hidden">
+      
 
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
         <motion.div
@@ -76,13 +74,13 @@ export default function PortfolioSection() {
         >
           {/* Section Header */}
           <motion.div variants={itemVariants} className="text-center mb-16 lg:mb-20">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 text-white text-sm font-semibold mb-6">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-black text-white text-sm font-semibold mb-6">
               Our Work
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
               Recent Projects That
               <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-pink-500">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-rose-500">
                 Delivered Results
               </span>
             </h2>
@@ -101,7 +99,7 @@ export default function PortfolioSection() {
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
               >
-                <div className="relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div className="relative overflow-hidden rounded-2xl bg-white border border-black/10 shadow-sm hover:border-black/20 hover:shadow-lg transition-all duration-500 hover:-translate-y-1">
                   {/* Image Container */}
                   <div className="relative aspect-[4/5] overflow-hidden">
                     <img
@@ -111,7 +109,7 @@ export default function PortfolioSection() {
                     />
                     
                     {/* Overlay */}
-                    <div className={`absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent transition-opacity duration-500 ${
+                    <div className={`absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent transition-opacity duration-500 ${
                       hoveredIndex === index ? 'opacity-90' : 'opacity-0'
                     }`} />
                     
@@ -119,11 +117,11 @@ export default function PortfolioSection() {
                     <div className={`absolute inset-0 flex flex-col justify-end p-6 transition-all duration-500 ${
                       hoveredIndex === index ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
                     }`}>
-                      <span className="inline-block px-3 py-1 rounded-full bg-orange-500/90 text-white text-xs font-semibold mb-3 w-fit">
+                      <span className="inline-block px-3 py-1 rounded-full bg-red-500 text-white text-xs font-semibold mb-3 w-fit">
                         {item.category}
                       </span>
                       <h3 className="text-lg font-bold text-white mb-2">{item.title}</h3>
-                      <div className="flex items-center text-orange-300 text-sm font-medium">
+                      <div className="flex items-center text-red-400 text-sm font-medium">
                         <span>View Project</span>
                         <ExternalLink className="w-4 h-4 ml-1" />
                       </div>
@@ -136,7 +134,7 @@ export default function PortfolioSection() {
 
           {/* View All Button */}
           <motion.div variants={itemVariants} className="text-center mt-12">
-            <button className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 text-white font-semibold hover:from-orange-600 hover:to-pink-600 transition-all duration-300 shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 hover:scale-105">
+            <button className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-red-500 to-rose-500 text-white font-semibold hover:from-red-600 hover:to-rose-600 transition-all duration-300 shadow-lg shadow-red-500/30 hover:shadow-red-500/50 hover:scale-105">
               View Full Portfolio
               <ExternalLink className="w-5 h-5" />
             </button>
